@@ -1,4 +1,4 @@
-package  com.eightbp.offline.developer
+package com.eightbp.offline.developer
 
 import android.view.LayoutInflater
 import android.view.View
@@ -6,7 +6,7 @@ import android.view.ViewGroup
 import android.widget.ImageView
 import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
-import  com.eightbp.offline.R
+import com.eightbp.offline.R
 
 class AvatarGridAdapter(
     private val items: List<Pair<String, String>>,
