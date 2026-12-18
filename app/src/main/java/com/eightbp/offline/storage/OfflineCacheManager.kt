@@ -1,4 +1,4 @@
-package com.8bp.static.storage
+package com.eightbp.offline.storage
 
 import android.content.Context
 import android.webkit.WebResourceRequest
