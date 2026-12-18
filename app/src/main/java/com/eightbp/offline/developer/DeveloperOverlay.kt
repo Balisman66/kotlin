@@ -1,4 +1,4 @@
-package com.8bp.static.developer
+package com.eightbp.offline.developer
 
 import android.content.Context
 import android.view.LayoutInflater
@@ -6,9 +6,9 @@ import android.view.View
 import android.widget.*
 import androidx.recyclerview.widget.GridLayoutManager
 import androidx.recyclerview.widget.RecyclerView
-import com.8bp.static.R
-import com.8bp.static.storage.LocalStorageManager
-import com.8bp.static.storage.OfflineCacheManager
+import com.eightbp.offline.R
+import com.eightbp.offline.storage.LocalStorageManager
+import com.eightbp.offline.storage.OfflineCacheManager
 import android.webkit.WebView
 import android.widget.FrameLayout
 import java.io.File
