@@ -1,4 +1,4 @@
-package com.8bp.static
+package com.eightbp.offline
 
 import android.content.Intent
 import android.os.Bundle
