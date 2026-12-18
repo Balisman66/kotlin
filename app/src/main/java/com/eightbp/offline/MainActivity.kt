@@ -1,4 +1,4 @@
-package com.8bp.static
+package com.eightbp.offline
 
 import android.annotation.SuppressLint
 import android.graphics.Bitmap
@@ -9,10 +9,10 @@ import android.view.View
 import android.webkit.*
 import android.widget.FrameLayout
 import androidx.appcompat.app.AppCompatActivity
-import com.8bp.static.developer.DeveloperOverlay
-import com.8bp.static.storage.LocalStorageManager
-import com.8bp.static.storage.OfflineCacheManager
-import com.8bp.static.util.WebViewUtils
+import com.eightbp.offline.developer.DeveloperOverlay
+import com.eightbp.offline.storage.LocalStorageManager
+import com.eightbp.offline.storage.OfflineCacheManager
+import com.eightbp.offline.util.WebViewUtils
 
 class MainActivity : AppCompatActivity() {
 
