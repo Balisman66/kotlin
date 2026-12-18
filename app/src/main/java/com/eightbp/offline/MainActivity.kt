@@ -69,12 +69,12 @@ class MainActivity : AppCompatActivity() {
                 view: WebView?,
                 request: WebResourceRequest?
             ): WebResourceResponse? {
-                request ?: return super.shouldInterceptRequest(view, request)
+                val validRequest = request ?: return super.shouldInterceptRequest(view, null as WebResourceRequest?)
 
-                val url = request.url.toString()
+                val url = validRequest.url.toString()
 
                 // 1. Intentar servir desde caché offline
-                val cached = cacheManager.getCachedResponse(request)
+                val cached = cacheManager.getCachedResponse(validRequest)
                 if (cached != null) {
                     return cached
                 }
@@ -84,7 +84,7 @@ class MainActivity : AppCompatActivity() {
                     cacheManager.downloadAndCache(url)
                 }
 
-                return super.shouldInterceptRequest(view, request)
+                return super.shouldInterceptRequest(view, validRequest)
             }
 
             override fun onPageFinished(view: WebView?, url: String?) {
