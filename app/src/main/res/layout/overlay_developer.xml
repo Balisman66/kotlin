@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#E6000000"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Header -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Developer Mode"
+                android:textColor="#FFFFFF"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <ImageButton
+                android:id="@+id/btnClose"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_alignParentEnd="true"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:src="@android:drawable/ic_menu_close_clear_cancel"
+                android:tint="#FFFFFF" />
+        </RelativeLayout>
+
+        <!-- USER_ID -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="USER_ID"
+            android:textColor="#AAAAAA"
+            android:textSize="12sp" />
+
+        <EditText
+            android:id="@+id/inputUserId"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#33FFFFFF"
+            android:padding="10dp"
+            android:textColor="#FFFFFF"
+            android:inputType="text"
+            android:layout_marginBottom="10dp" />
+
+        <!-- PHOTO_URL / Avatar actual -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="PHOTO_URL (Avatar actual)"
+            android:textColor="#AAAAAA"
+            android:textSize="12sp" />
+
+        <EditText
+            android:id="@+id/inputPhotoUrl"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#33FFFFFF"
+            android:padding="10dp"
+            android:textColor="#FFFFFF"
+            android:inputType="text"
+            android:layout_marginBottom="10dp" />
+
+        <!-- CURRENT_AVATAR -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CURRENT_AVATAR"
+            android:textColor="#AAAAAA"
+            android:textSize="12sp" />
+
+        <EditText
+            android:id="@+id/inputCurrentAvatar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#33FFFFFF"
+            android:padding="10dp"
+            android:textColor="#FFFFFF"
+            android:inputType="text"
+            android:layout_marginBottom="10dp" />
+
+        <!-- SCORE -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="QUICKFIRE_LOCAL_BEST_SCORE"
+            android:textColor="#AAAAAA"
+            android:textSize="12sp" />
+
+        <EditText
+            android:id="@+id/inputScore"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#33FFFFFF"
+            android:padding="10dp"
+            android:textColor="#FFFFFF"
+            android:inputType="number"
+            android:layout_marginBottom="10dp" />
+
+        <!-- CURRENT_CUE -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CURRENT_CUE (null = default)"
+            android:textColor="#AAAAAA"
+            android:textSize="12sp" />
+
+        <EditText
+            android:id="@+id/inputCue"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#33FFFFFF"
+            android:padding="10dp"
+            android:textColor="#FFFFFF"
+            android:hint="dejar vacío = null"
+            android:textColorHint="#666666"
+            android:inputType="text"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Botones principales -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="16dp">
+
+            <Button
+                android:id="@+id/btnInject"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="INJECTAR"
+                android:layout_marginEnd="8dp" />
+
+            <Button
+                android:id="@+id/btnReload"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="RELOAD" />
+        </LinearLayout>
+
+        <!-- Título Avatares -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Avatares guardados (tocar para aplicar)"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerAvatars"
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:background="#22FFFFFF"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Botones extras -->
+        <Button
+            android:id="@+id/btnClearCache"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Limpiar Caché Offline"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnExportCache"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Exportar carpeta offline completa"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/txtStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="#4CAF50"
+            android:textSize="13sp"
+            android:layout_marginTop="8dp" />
+
+    </LinearLayout>
+</ScrollView>
