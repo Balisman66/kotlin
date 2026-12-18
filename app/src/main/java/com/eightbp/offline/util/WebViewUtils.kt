@@ -1,4 +1,4 @@
-package com.8bp.static.util
+package com.eightbp.offline.util
 
 object WebViewUtils {
     // User-Agent moderno tipo Safari iOS / Chrome reciente
