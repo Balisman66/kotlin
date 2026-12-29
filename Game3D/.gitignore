@@ -1,0 +1,7 @@
+# Binarios originales del juego (no versionar: APK/XAPK y librerias .so)
+*.xapk
+*.apk
+*.so
+*.bundle
+merged*.apk
+!Game3D.zip
