@@ -2,9 +2,10 @@
 
 > En este repo el material va comprimido en `Game3D.zip`, adjunto a la
 > release `game3d-1.4.1.0` de este repositorio (descarga junto a esta carpeta).
-> SHA-256 del zip: `0ff5b098a20f899e142d6d870add64d38d1c05bccb18415b0a72a18878e8d45f`.
+> SHA-256 del zip: `66da04a7b653e27311602df2b71bd83c1f6e285d8dba001dfb5bd92649d0fbcb`.
 > Descarga directa: https://github.com/Balisman66/kotlin/releases/download/game3d-1.4.1.0/Game3D.zip
-> Dentro del zip está esta misma carpeta completa: descomprimir para usarla.
+> Dentro del zip está esta misma carpeta completa, incluido el audio
+> decodificado (22 WAV en `assets-extracted/audio/`): descomprimir para usarla.
 
 Juego: **Pool Live Tour Max** (RETA Games), paquete `com.PoolLiveTour`, versionCode 42 / versionName 1.4.1.0.
 Fuente: XAPK de APKPure (244,4 MiB, variante armeabi-v7a) verificado por SHA-256
@@ -24,7 +25,8 @@ Unity 6000.3.9f1 · IL2CPP metadata v39 · minSdk 25 · targetSdk 36.
 - `assets-extracted/` — bundles Addressables + `data.unity3d` con UnityPy:
   4.220 texturas PNG, 4.079 sprites PNG, 133 mallas OBJ, 11 TextAsset,
   17.475 JSON typetree, 858 MonoBehaviour JSON + 5.224 en crudo, `containers.txt` (920 rutas).
-  Limitación: 22 AudioClip no decodifican (FMOD).
+  Los 22 AudioClip están decodificados a WAV en `audio/` (desde
+  `sharedassets0.resource` FSB5/Vorbis del bundle original, vía FMOD).
 - `links/` — URLs encontradas en Java/smali/nativo/metadata/assets (`links-clean.txt`, 259 únicas; `links-all.txt`).
 - `scripts/` — scripts usados (descarga APKPure, extracción de bundles).
 
