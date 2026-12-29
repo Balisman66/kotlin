@@ -3,6 +3,7 @@
 > En este repo el material va comprimido en `Game3D.zip`, adjunto a la
 > release `game3d-1.4.1.0` de este repositorio (descarga junto a esta carpeta).
 > SHA-256 del zip: `0ff5b098a20f899e142d6d870add64d38d1c05bccb18415b0a72a18878e8d45f`.
+> Descarga directa: https://github.com/Balisman66/kotlin/releases/download/game3d-1.4.1.0/Game3D.zip
 > Dentro del zip está esta misma carpeta completa: descomprimir para usarla.
 
 Juego: **Pool Live Tour Max** (RETA Games), paquete `com.PoolLiveTour`, versionCode 42 / versionName 1.4.1.0.
